@@ -76,3 +76,11 @@ a.card{font-weight:600}a.back{display:inline-block;text-decoration:none}.rev{mar
 [data-page=info] main h1,[data-page=info] main h2,#reviews-title,.rev b{font-family:'Playfair Display',Georgia,serif}
 .rev blockquote{font:500 1.05rem/1.7 Poppins,system-ui,sans-serif}
 #revs~.box label,#revs~.box input,#revs~.box textarea,#revs~.box .btn{font-family:Poppins,system-ui,sans-serif}
+
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+input,textarea,#out .big{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+img,a{-webkit-touch-callout:none;-webkit-user-drag:none}
+.dust{position:fixed;border-radius:50%;pointer-events:none;z-index:999}
+a.cat,a.card,.btn{transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
+@media(hover:hover){a.cat:hover,a.card:hover{transform:translateY(-5px);box-shadow:0 14px 28px #5b45e040,0 0 0 1.5px var(--a),inset 2px 2px 4px var(--hi)}.btn:hover{box-shadow:0 8px 18px #5b45e040}}
+a.cat:active,a.card:active{transform:scale(.96)}
