@@ -1,0 +1,41 @@
+{
+  "background_color": "#ffffff",
+  "description": "Photo, signature, PDF aur hisaab ke free tools. Files aapke browser me hi rehti hain.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Your Helper",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "DestiQora",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://destiqora.github.io/your-helper/manifest.webmanifest",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://destinpresents.github.io/ds/og.png",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "yourhelper.destiqora",
+  "categories": [
+    "lifestyle",
+    "productivity"
+  ]
+}
